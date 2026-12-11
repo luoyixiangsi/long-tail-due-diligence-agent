@@ -136,14 +136,15 @@ if (fixtureName) {
 
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, 'report.json'), `${JSON.stringify(report, null, 2)}\n`);
-writeFileSync(join(outDir, 'memo.md'), buildMemo(report));
+const memo = buildMemo(report);
+writeFileSync(join(outDir, 'memo.md'), memo);
 
 const dashDir = join(outDir, 'dashboard');
 mkdirSync(dashDir, { recursive: true });
 for (const name of ['index.html', 'app.js', 'app.css']) {
   copyFileSync(join(root, 'dashboard', name), join(dashDir, name));
 }
-writeFileSync(join(dashDir, 'data.js'), `window.DILIGENCE=${JSON.stringify(report)};\n`);
+writeFileSync(join(dashDir, 'data.js'), `window.DILIGENCE=${JSON.stringify({ report, memo })};\n`);
 
 const unavailable = Object.entries(report.pillars)
   .filter(([, p]) => p.status === 'unavailable')

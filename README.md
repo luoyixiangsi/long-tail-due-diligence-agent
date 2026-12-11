@@ -8,6 +8,10 @@ Give it a ticker or a Solana token address. It gathers CoinGecko price history, 
 ![BONK report](screenshots/2-bonk-report.png)
 ![Watchlist board](screenshots/3-watchlist-board.png)
 
+## Demo
+
+[Watch the 2-minute demo](demo/long-tail-demo.mp4) — a captioned walkthrough using live CoinGecko Analyst-key data: a BONK memo, the dashboard, the ranked watchlist board, and the endpoint behind every figure.
+
 ## Quickstart
 
 ```bash

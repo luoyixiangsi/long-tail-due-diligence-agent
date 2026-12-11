@@ -147,7 +147,8 @@ if (window.DILIGENCE) {
   if (window.DILIGENCE.board) {
     renderBoard(window.DILIGENCE);
   } else {
-    render(window.DILIGENCE, null);
+    // Current CLI embeds { report, memo }; older data.js files held the report alone.
+    render(window.DILIGENCE.report ?? window.DILIGENCE, window.DILIGENCE.memo ?? null);
     $('status').textContent = 'Showing the report the CLI generated. Run the server (node src/serve.mjs) to check a live token.';
   }
 }
