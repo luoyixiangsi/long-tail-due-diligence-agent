@@ -1,0 +1,8 @@
+{
+  "decimals": 5,
+  "supplyRaw": "8799425411766351942",
+  "mintAuthority": null,
+  "freezeAuthority": null,
+  "isInitialized": true,
+  "program": "spl-token"
+}

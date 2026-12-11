@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Bonk / USDC",
+    "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+    "reserveUsd": 189199.5483,
+    "createdAt": "2026-05-01T01:08:20Z",
+    "volume24hUsd": 213813.692806824
+  },
+  {
+    "name": "Bonk / SOL",
+    "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+    "reserveUsd": 183415.7168,
+    "createdAt": "2026-05-01T00:00:04Z",
+    "volume24hUsd": 181163.759441614
+  },
+  {
+    "name": "Bonk / SOL",
+    "address": "BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez",
+    "reserveUsd": 79980.5161,
+    "createdAt": "2023-07-05T14:39:01Z",
+    "volume24hUsd": 387.4561643739
+  },
+  {
+    "name": "Bonk / USDC",
+    "address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+    "reserveUsd": 57146.6746,
+    "createdAt": "2026-06-16T19:28:58Z",
+    "volume24hUsd": 3697.8859326981
+  },
+  {
+    "name": "Bonk / SOL",
+    "address": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+    "reserveUsd": 45528.0786,
+    "createdAt": "2023-07-05T14:33:04Z",
+    "volume24hUsd": 4138.0269337671
+  },
+  {
+    "name": "Bonk / SOL",
+    "address": "AtcGozT6i1GR3wJAjVwRwmt7qbHqZrBUqKs2DcMAKoVe",
+    "reserveUsd": 30419.2343,
+    "createdAt": "2024-03-19T03:11:43Z",
+    "volume24hUsd": 5825.254672596
+  },
+  {
+    "name": "Bonk / USDC",
+    "address": "8QaXeHBrShJTdtN1rWCccBxpSVvKksQ2PCu5nufb2zbk",
+    "reserveUsd": 29830.2689,
+    "createdAt": "2023-07-05T14:33:05Z",
+    "volume24hUsd": 1184.5052956923
+  },
+  {
+    "name": "Bonk / SOL 0.25%",
+    "address": "GtKKKs3yaPdHbQd2aZS4SfWhy8zQ988BJGnKNndLxYsN",
+    "reserveUsd": 19155.9513,
+    "createdAt": "2024-02-08T02:04:35Z",
+    "volume24hUsd": 7947.540112523
+  },
+  {
+    "name": "Bonk / USDC",
+    "address": "G7mw1d83ismcQJKkzt62Ug4noXCjVhu3eV7U5EMgge6Z",
+    "reserveUsd": 18937.9344,
+    "createdAt": "2023-01-05T08:16:55Z",
+    "volume24hUsd": 1672.7389910972
+  },
+  {
+    "name": "Bonk / SOL",
+    "address": "278P6iwdEeX5tUFMGxmi2tii3EAho4iHzfiroKLKCQKj",
+    "reserveUsd": 12395.1668,
+    "createdAt": "2024-03-20T03:23:17Z",
+    "volume24hUsd": 493.3574295472
+  },
+  {
+    "name": "BOP / Bonk",
+    "address": "2Sra9Xw28W25LecbFhHzV4nP2BoWx7G1mqyMJPnJHFF5",
+    "reserveUsd": 11364.4898,
+    "createdAt": "2026-09-22T05:28:12Z",
+    "volume24hUsd": 322.8093892303
+  },
+  {
+    "name": "Bonk / SOL",
+    "address": "HVNwzt7Pxfu76KHCMQPTLuTCLTm6WnQ1esLv4eizseSv",
+    "reserveUsd": 10762.5717,
+    "createdAt": "2023-01-05T08:27:43Z",
+    "volume24hUsd": 975.425095871
+  },
+  {
+    "name": "Bonk / SOL",
+    "address": "7eexH14UjhNxJe6zTT3f1Vb1E8iACsBMVaWheDEmxdT2",
+    "reserveUsd": 4818.7447,
+    "createdAt": "2024-03-19T03:11:43Z",
+    "volume24hUsd": 1788.2455431112
+  },
+  {
+    "name": "Bonk / SOL",
+    "address": "6oFWm7KPLfxnwMb3z5xwBoXNSPP3JJyirAPqPSiVcnsp",
+    "reserveUsd": 3783.121,
+    "createdAt": "2024-05-10T09:34:00Z",
+    "volume24hUsd": 1376.323107198
+  },
+  {
+    "name": "BONKUJI / Bonk",
+    "address": "JDVgo6KBPWrHBYVLa4jz7zYuee1wDoiSQfy8amu4cRfA",
+    "reserveUsd": 2320.3961,
+    "createdAt": "2026-12-10T11:08:05Z",
+    "volume24hUsd": 1658.0060603557
+  },
+  {
+    "name": "RISK / Bonk",
+    "address": "2ZfS5ci8BgYQrGHPm9iBGZS12A9dVs1vFwtyStp1qz8W",
+    "reserveUsd": 2242.6706,
+    "createdAt": "2026-12-09T16:28:29Z",
+    "volume24hUsd": 1647.6868844988
+  },
+  {
+    "name": "TTT / Bonk",
+    "address": "26Demb2phKppDWKNZ6uL5XHMM4sGUbcSSrZNy1vSSHeL",
+    "reserveUsd": 2011.6046,
+    "createdAt": "2026-12-09T21:19:24Z",
+    "volume24hUsd": 1864.8079771767
+  },
+  {
+    "name": "TOP / Bonk",
+    "address": "Ah9EnQ4QSpLJyyTvVZso4Vmv5Tuetk7Bjm6EfPSerZ39",
+    "reserveUsd": 1995.2528,
+    "createdAt": "2026-12-09T17:00:49Z",
+    "volume24hUsd": 7920.8512045269
+  },
+  {
+    "name": "bonk / Bonk",
+    "address": "65XfXy4hM7RDewDTNSxSJUSCQwdaSAyesVXYMUFdFv5T",
+    "reserveUsd": 1886.4746,
+    "createdAt": "2026-12-09T17:00:10Z",
+    "volume24hUsd": 54722.01775856
+  },
+  {
+    "name": "TOP / Bonk",
+    "address": "G7McjeKA7MzhJ1ryB1HoAmBsKMv1uX41iUugx5WuRTx1",
+    "reserveUsd": 1090.3945,
+    "createdAt": "2026-12-09T17:01:10Z",
+    "volume24hUsd": 4313.511893776
+  }
+]

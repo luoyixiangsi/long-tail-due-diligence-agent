@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Due-Diligence Agent — Long Tail</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1>Token Due-Diligence Agent</h1>
+  <p class="sub">Type a ticker or a Solana token address. Every figure in the memo links back to the CoinGecko data behind it. Data by CoinGecko API.</p>
+  <form id="form">
+    <input id="query" type="text" placeholder="e.g. solana, bonk, or a Solana mint address" autocomplete="off" spellcheck="false">
+    <button type="submit">Run diligence</button>
+  </form>
+  <p id="status" class="status"></p>
+</header>
+<main id="report" hidden>
+  <section class="card" id="boardCard" hidden>
+    <h3>Watchlist board</h3>
+    <p class="muted">Ranked by diligence score. Click a row to open its memo. Every figure traces to CoinGecko data; see Sources in each report.</p>
+    <table id="boardTable">
+      <thead><tr><th>#</th><th>Token</th><th>Score</th><th>Verdict</th><th>Price</th><th>Market cap</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+  <section class="card" id="headline">
+    <div class="score" id="score">—</div>
+    <div>
+      <h2 id="tokenName">—</h2>
+      <p id="verdict">—</p>
+      <p id="advice" class="muted">—</p>
+      <p class="muted" id="meta">—</p>
+    </div>
+  </section>
+  <section class="card">
+    <h3>Market</h3>
+    <dl id="market"></dl>
+  </section>
+  <section class="card">
+    <h3>Price — last 30 days</h3>
+    <canvas id="chart" width="640" height="180"></canvas>
+    <p id="priceStats" class="muted"></p>
+  </section>
+  <section class="card">
+    <h3>Solana — onchain record</h3>
+    <dl id="solana"></dl>
+  </section>
+  <section class="card">
+    <h3>Score — how the number is built</h3>
+    <ul id="pillars"></ul>
+    <p id="weights" class="muted"></p>
+  </section>
+  <section class="card">
+    <h3>Comparables</h3>
+    <table id="comparables">
+      <thead><tr><th>Token</th><th>Market cap</th><th>24h volume</th><th>24h change</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p id="comparablesNote" class="muted"></p>
+  </section>
+  <section class="card">
+    <h3>Memo</h3>
+    <pre id="memo"></pre>
+  </section>
+  <section class="card">
+    <h3>Sources</h3>
+    <ul id="sources"></ul>
+    <p class="muted">Data by CoinGecko API. Not investment advice.</p>
+  </section>
+</main>
+<footer>
+  <p>Long Tail hackathon (Superteam + CoinGecko), AI Agents track. Built Dec 2026. <a href="https://www.coingecko.com/en/api">CoinGecko API</a> · <a href="https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/">Superteam listing</a></p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

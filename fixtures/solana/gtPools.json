@@ -1,0 +1,142 @@
+[
+  {
+    "name": "MONERO / SOL",
+    "address": "HWwd82pM8UbLybbBMfCnBKJNikThREAF8nHTh9Jp9g8c",
+    "reserveUsd": 1926547588.2944,
+    "createdAt": "2026-12-05T21:51:01Z",
+    "volume24hUsd": 3212755.32614418
+  },
+  {
+    "name": "MONERO / SOL",
+    "address": "4attA51Kz2DH9dZA9upJ1yWi5h12CdZaNJja1icNb7AY",
+    "reserveUsd": 1921123596.0131,
+    "createdAt": "2026-12-08T21:16:06Z",
+    "volume24hUsd": 270405.006989761
+  },
+  {
+    "name": "MONERO / SOL",
+    "address": "7Bqxw8DRkHJc1iGcxbXJFqH9NPtJABetRSFQJsPEYaJp",
+    "reserveUsd": 1758784927.1149,
+    "createdAt": "2026-12-09T17:56:09Z",
+    "volume24hUsd": 3568794.83728353
+  },
+  {
+    "name": "MONERO / SOL",
+    "address": "2v3WiCjuh2Uj3h6WFDV1Urx3MVjTSmMZpc8nJLQuL8PP",
+    "reserveUsd": 956715865.2527,
+    "createdAt": "2026-12-10T09:47:01Z",
+    "volume24hUsd": 71602.0413820612
+  },
+  {
+    "name": "MONERO / SOL",
+    "address": "E7g5wowF7tcqNgsdtBkrYxaR4vCKL1WpqUYtkskPRGya",
+    "reserveUsd": 944063701.9716,
+    "createdAt": "2026-12-08T07:21:22Z",
+    "volume24hUsd": 2881202.63245921
+  },
+  {
+    "name": "CAESER / SOL",
+    "address": "7ib5PQaBQ1pJmAeJD1vqkfqfQiJnJNASiSWCC1WJWh9z",
+    "reserveUsd": 362656694.345,
+    "createdAt": "2026-12-09T17:12:18Z",
+    "volume24hUsd": 84360.5525415024
+  },
+  {
+    "name": "QBTC / SOL",
+    "address": "CRjgLJqRWRZs1m9KUV6wf1gEToNcAxUSgigJRHN7ZDQT",
+    "reserveUsd": 125306008.5806,
+    "createdAt": "2026-12-10T09:38:23Z",
+    "volume24hUsd": 541461.95721043
+  },
+  {
+    "name": "USOV / SOL",
+    "address": "5UEeoauRDxAEViqnsdK8fuwXnJQdBMx6HpVRtFMT79qi",
+    "reserveUsd": 125207537.248,
+    "createdAt": "2026-12-09T13:19:51Z",
+    "volume24hUsd": 2030195.36650706
+  },
+  {
+    "name": "IOTA / SOL",
+    "address": "89H89zom8X3x52soiNLhscxSP1WWfsGLMj8LABUxsAJg",
+    "reserveUsd": 14764829.9299,
+    "createdAt": "2026-12-09T21:41:45Z",
+    "volume24hUsd": 778781.238045734
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+    "reserveUsd": 14401630.422,
+    "createdAt": "2026-05-01T00:00:06Z",
+    "volume24hUsd": 83081009.3862531
+  },
+  {
+    "name": "KAS / SOL",
+    "address": "9CmRkatTTcNZWHynYbCUV1SsiXvYqy73U7U1UXpagM97",
+    "reserveUsd": 12352699.9568,
+    "createdAt": "2026-12-10T05:02:13Z",
+    "volume24hUsd": 2336473.07767394
+  },
+  {
+    "name": "DOOMSDAY / SOL",
+    "address": "8XKPUTkuQ1ty3iGRy7rETQ6JD4joQeNjz8Q4Bh5KVfem",
+    "reserveUsd": 12316394.2209,
+    "createdAt": "2026-12-10T11:28:00Z",
+    "volume24hUsd": 983758.89370069
+  },
+  {
+    "name": "NEURABOOK / SOL",
+    "address": "s2c9CB4Zoqzm456ZWzJ2SL8ghsgAvTdRD77dTmFt7sh",
+    "reserveUsd": 12286479.5546,
+    "createdAt": "2026-12-10T10:08:14Z",
+    "volume24hUsd": 1586592.49131574
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+    "reserveUsd": 9535843.309,
+    "createdAt": "2026-05-01T00:00:00Z",
+    "volume24hUsd": 2434587.85796129
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+    "reserveUsd": 5056545.2453,
+    "createdAt": "2026-05-01T00:00:00Z",
+    "volume24hUsd": 16172359.6007868
+  },
+  {
+    "name": "WETH / SOL",
+    "address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+    "reserveUsd": 3598201.2593,
+    "createdAt": "2026-05-01T00:00:04Z",
+    "volume24hUsd": 10345400.8451169
+  },
+  {
+    "name": "ZEC / SOL",
+    "address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+    "reserveUsd": 2887527.6134,
+    "createdAt": "2026-05-09T02:35:31Z",
+    "volume24hUsd": 10240381.6790645
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
+    "reserveUsd": 2503688.7792,
+    "createdAt": "2026-05-01T00:00:06Z",
+    "volume24hUsd": 18678049.5753567
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "BGm1tav58oGcsQJehL9WXBFXF7D27vZsKefj4xJKD5Y",
+    "reserveUsd": 2240446.8116,
+    "createdAt": "2026-05-01T00:00:06Z",
+    "volume24hUsd": 7135536.91785191
+  },
+  {
+    "name": "WBTC / SOL",
+    "address": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
+    "reserveUsd": 1298384.0962,
+    "createdAt": "2026-05-01T00:00:02Z",
+    "volume24hUsd": 9424307.39992009
+  }
+]

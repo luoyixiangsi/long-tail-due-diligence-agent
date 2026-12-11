@@ -1,0 +1,3286 @@
+{
+  "name": "Solana",
+  "tickers": [
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Binance",
+        "identifier": "binance",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 4290420.944,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 5406,
+        "eth": 173225,
+        "usd": 255972888
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016787,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.binance.com/en/trade/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "THB",
+      "market": {
+        "name": "Bitazza",
+        "identifier": "bitazza",
+        "has_trading_incentive": false
+      },
+      "last": 2027.46,
+      "volume": 4159383.881,
+      "converted_last": {
+        "btc": 0.00124752,
+        "eth": 0.04038487,
+        "usd": 59.68
+      },
+      "converted_volume": {
+        "btc": 5189,
+        "eth": 167976,
+        "usd": 248216851
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.150215,
+      "timestamp": "2026-12-10T15:11:51+00:00",
+      "last_traded_at": "2026-12-10T15:11:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://trade.bitazza.com/gl/exchange",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "BVOX",
+        "identifier": "bitvenus_spot",
+        "has_trading_incentive": false
+      },
+      "last": 59.8,
+      "volume": 3484647.77491147,
+      "converted_last": {
+        "btc": 0.00126225,
+        "eth": 0.04044922,
+        "usd": 59.77
+      },
+      "converted_volume": {
+        "btc": 4398,
+        "eth": 140951,
+        "usd": 208282391
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.050251,
+      "timestamp": "2026-12-10T15:13:32+00:00",
+      "last_traded_at": "2026-12-10T15:13:32+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.bitvenus.me/exchange/SOL/USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Deepcoin",
+        "identifier": "deepcoin",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 3439331.55326164,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 4333,
+        "eth": 138862,
+        "usd": 205195630
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016807,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.deepcoin.com/en/Spot?currentId=SOL",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "FameEX",
+        "identifier": "fameex",
+        "has_trading_incentive": false
+      },
+      "last": 59.77,
+      "volume": 2930898.5197,
+      "converted_last": {
+        "btc": 0.00126162,
+        "eth": 0.04042892,
+        "usd": 59.74
+      },
+      "converted_volume": {
+        "btc": 3698,
+        "eth": 118493,
+        "usd": 175096120
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.01679,
+      "timestamp": "2026-12-10T15:13:32+00:00",
+      "last_traded_at": "2026-12-10T15:13:32+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.fameex.com/en-US/trade/sol-usdt",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USD",
+      "market": {
+        "name": "Coinbase Exchange",
+        "identifier": "gdax",
+        "has_trading_incentive": false
+      },
+      "last": 59.66,
+      "volume": 2266952.38237314,
+      "converted_last": {
+        "btc": 0.00124777,
+        "eth": 0.0403931,
+        "usd": 59.69
+      },
+      "converted_volume": {
+        "btc": 2829,
+        "eth": 91569,
+        "usd": 135311018
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016804,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.coinbase.com/advanced-trade/spot/SOL-USD",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "Deribit Spot",
+        "identifier": "deribit_spot",
+        "has_trading_incentive": false
+      },
+      "last": 59.25,
+      "volume": 2267855.37663035,
+      "converted_last": {
+        "btc": 0.00125064,
+        "eth": 0.04007719,
+        "usd": 59.22
+      },
+      "converted_volume": {
+        "btc": 2836,
+        "eth": 90889,
+        "usd": 134306241
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016748,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.deribit.com/spot/SOL_USDC",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "CoinUp.io",
+        "identifier": "coinup",
+        "has_trading_incentive": false
+      },
+      "last": 59.71,
+      "volume": 2209988.33,
+      "converted_last": {
+        "btc": 0.00126035,
+        "eth": 0.04038834,
+        "usd": 59.68
+      },
+      "converted_volume": {
+        "btc": 2785,
+        "eth": 89258,
+        "usd": 131895366
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.033619,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.coinup.io/en_US/trade/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "BTCC",
+        "identifier": "btcc",
+        "has_trading_incentive": false
+      },
+      "last": 59.72,
+      "volume": 2146288.1815,
+      "converted_last": {
+        "btc": 0.00126056,
+        "eth": 0.0403951,
+        "usd": 59.69
+      },
+      "converted_volume": {
+        "btc": 2706,
+        "eth": 86700,
+        "usd": 128115099
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016898,
+      "timestamp": "2026-12-10T15:12:57+00:00",
+      "last_traded_at": "2026-12-10T15:12:57+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.btcc.com/en-US/spot/SOLUSDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Toobit",
+        "identifier": "toobit",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 1757829.701,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 2215,
+        "eth": 70972,
+        "usd": 104874732
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016798,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.toobit.com/en-US/spot/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Gate",
+        "identifier": "gate",
+        "has_trading_incentive": false
+      },
+      "last": 59.74,
+      "volume": 1739965.699,
+      "converted_last": {
+        "btc": 0.00126098,
+        "eth": 0.04040863,
+        "usd": 59.71
+      },
+      "converted_volume": {
+        "btc": 2194,
+        "eth": 70310,
+        "usd": 103895895
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016812,
+      "timestamp": "2026-12-10T15:14:51+00:00",
+      "last_traded_at": "2026-12-10T15:14:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.gate.com/trade/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "MEXC",
+        "identifier": "mxc",
+        "has_trading_incentive": false
+      },
+      "last": 59.7,
+      "volume": 1725796.537,
+      "converted_last": {
+        "btc": 0.00126014,
+        "eth": 0.04038157,
+        "usd": 59.67
+      },
+      "converted_volume": {
+        "btc": 2175,
+        "eth": 69690,
+        "usd": 102980835
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016567,
+      "timestamp": "2026-12-10T15:14:51+00:00",
+      "last_traded_at": "2026-12-10T15:14:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.mexc.com/exchange/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "XT.COM",
+        "identifier": "xt",
+        "has_trading_incentive": false
+      },
+      "last": 59.71,
+      "volume": 1496607.607,
+      "converted_last": {
+        "btc": 0.00126035,
+        "eth": 0.04038834,
+        "usd": 59.68
+      },
+      "converted_volume": {
+        "btc": 1886,
+        "eth": 60445,
+        "usd": 89319751
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016781,
+      "timestamp": "2026-12-10T15:14:51+00:00",
+      "last_traded_at": "2026-12-10T15:14:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.xt.com/en/trade/sol_usdt",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "OrangeX",
+        "identifier": "orangex",
+        "has_trading_incentive": false
+      },
+      "last": 59.7,
+      "volume": 1484627.31,
+      "converted_last": {
+        "btc": 0.00126014,
+        "eth": 0.04038157,
+        "usd": 59.67
+      },
+      "converted_volume": {
+        "btc": 1871,
+        "eth": 59952,
+        "usd": 88589910
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.01681,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.orangex.com/spot/SOL-USDT-SPOT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Bitget",
+        "identifier": "bitget",
+        "has_trading_incentive": false
+      },
+      "last": 59.71,
+      "volume": 1477659.0655,
+      "converted_last": {
+        "btc": 0.00126035,
+        "eth": 0.04038834,
+        "usd": 59.68
+      },
+      "converted_volume": {
+        "btc": 1862,
+        "eth": 59680,
+        "usd": 88188874
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016793,
+      "timestamp": "2026-12-10T15:14:51+00:00",
+      "last_traded_at": "2026-12-10T15:14:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.bitget.com/spot/SOLUSDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "WEEX",
+        "identifier": "weex",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 1121282.958633,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 1413,
+        "eth": 45272,
+        "usd": 66897407
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016807,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.weex.com/spot/SOL-USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "OKX",
+        "identifier": "okex",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 1117455.482252,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 1408,
+        "eth": 45117,
+        "usd": 66669054
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016628,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.okx.com/trade-spot/sol-usdt",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Tapbit",
+        "identifier": "tapbit",
+        "has_trading_incentive": false
+      },
+      "last": 59.75,
+      "volume": 1113046.29,
+      "converted_last": {
+        "btc": 0.00126119,
+        "eth": 0.04041539,
+        "usd": 59.72
+      },
+      "converted_volume": {
+        "btc": 1404,
+        "eth": 44984,
+        "usd": 66472746
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.050403,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.tapbit.com/spot/exchange/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Azbit",
+        "identifier": "azbit",
+        "has_trading_incentive": false
+      },
+      "last": 59.68,
+      "volume": 1034473.53,
+      "converted_last": {
+        "btc": 0.00125972,
+        "eth": 0.04036805,
+        "usd": 59.65
+      },
+      "converted_volume": {
+        "btc": 1303,
+        "eth": 41760,
+        "usd": 61707888
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016821,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://azbit.com/exchange/SOL_USDT?referralCode=OH5QDS1",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "BYDFi",
+        "identifier": "bydfi",
+        "has_trading_incentive": false
+      },
+      "last": 59.76,
+      "volume": 1027901.924,
+      "converted_last": {
+        "btc": 0.0012614,
+        "eth": 0.04042216,
+        "usd": 59.73
+      },
+      "converted_volume": {
+        "btc": 1297,
+        "eth": 41550,
+        "usd": 61398075
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.201511,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.bydfi.com/exchange/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Biconomy.com",
+        "identifier": "biconomy",
+        "has_trading_incentive": false
+      },
+      "last": 59.71,
+      "volume": 953291.513,
+      "converted_last": {
+        "btc": 0.00126035,
+        "eth": 0.04038834,
+        "usd": 59.68
+      },
+      "converted_volume": {
+        "btc": 1201,
+        "eth": 38502,
+        "usd": 56893845
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.050378,
+      "timestamp": "2026-12-10T15:14:51+00:00",
+      "last_traded_at": "2026-12-10T15:14:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.biconomy.com/exchange/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "LBank",
+        "identifier": "lbank",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 946647.243,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 1193,
+        "eth": 38221,
+        "usd": 56478381
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.117489,
+      "timestamp": "2026-12-10T15:14:47+00:00",
+      "last_traded_at": "2026-12-10T15:14:47+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.lbank.com/trade/sol_usdt",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "Bullish",
+        "identifier": "bullish_com",
+        "has_trading_incentive": false
+      },
+      "last": 59.724,
+      "volume": 860180.5102448,
+      "converted_last": {
+        "btc": 0.00126064,
+        "eth": 0.04039781,
+        "usd": 59.7
+      },
+      "converted_volume": {
+        "btc": 1084,
+        "eth": 34749,
+        "usd": 51348879
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.011682,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://bullish.com/trade/",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Poloniex",
+        "identifier": "poloniex",
+        "has_trading_incentive": false
+      },
+      "last": 59.732,
+      "volume": 811386.617154,
+      "converted_last": {
+        "btc": 0.00126081,
+        "eth": 0.04040322,
+        "usd": 59.7
+      },
+      "converted_volume": {
+        "btc": 1023,
+        "eth": 32783,
+        "usd": 48442593
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.147745,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://poloniex.com/trade/SOL_USDT/?type=spot",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Pionex",
+        "identifier": "pionex",
+        "has_trading_incentive": false
+      },
+      "last": 59.7,
+      "volume": 751603.16,
+      "converted_last": {
+        "btc": 0.00126014,
+        "eth": 0.04038157,
+        "usd": 59.67
+      },
+      "converted_volume": {
+        "btc": 947.124,
+        "eth": 30351,
+        "usd": 44849274
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.01681,
+      "timestamp": "2026-12-10T15:14:47+00:00",
+      "last_traded_at": "2026-12-10T15:14:47+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.pionex.com/en/trade/SOL_USDT/Bot",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "KuCoin",
+        "identifier": "kucoin",
+        "has_trading_incentive": false
+      },
+      "last": 59.7,
+      "volume": 723056.9497829044,
+      "converted_last": {
+        "btc": 0.00126014,
+        "eth": 0.04038157,
+        "usd": 59.67
+      },
+      "converted_volume": {
+        "btc": 911.152,
+        "eth": 29198,
+        "usd": 43145879
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016795,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.kucoin.com/trade/SOL-USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Bybit",
+        "identifier": "bybit_spot",
+        "has_trading_incentive": false
+      },
+      "last": 59.81,
+      "volume": 718145.1845,
+      "converted_last": {
+        "btc": 0.00126246,
+        "eth": 0.04045598,
+        "usd": 59.78
+      },
+      "converted_volume": {
+        "btc": 906.629,
+        "eth": 29053,
+        "usd": 42931745
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016798,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.bybit.com/trade/spot/SOL/USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "Binance",
+        "identifier": "binance",
+        "has_trading_incentive": false
+      },
+      "last": 59.67,
+      "volume": 689085.319,
+      "converted_last": {
+        "btc": 0.0012595,
+        "eth": 0.04036128,
+        "usd": 59.64
+      },
+      "converted_volume": {
+        "btc": 867.906,
+        "eth": 27812,
+        "usd": 41098079
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016795,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.binance.com/en/trade/SOL_USDC",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Ourbit",
+        "identifier": "ourbit",
+        "has_trading_incentive": false
+      },
+      "last": 59.71,
+      "volume": 668159.74,
+      "converted_last": {
+        "btc": 0.00126035,
+        "eth": 0.04038834,
+        "usd": 59.68
+      },
+      "converted_volume": {
+        "btc": 842.115,
+        "eth": 26986,
+        "usd": 39876760
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016798,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.ourbit.com/exchange/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USD",
+      "market": {
+        "name": "Bitstamp by Robinhood",
+        "identifier": "bitstamp",
+        "has_trading_incentive": false
+      },
+      "last": 59.657,
+      "volume": 643608.31506,
+      "converted_last": {
+        "btc": 0.00124771,
+        "eth": 0.04039107,
+        "usd": 59.69
+      },
+      "converted_volume": {
+        "btc": 803.037,
+        "eth": 25996,
+        "usd": 38414092
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.011683,
+      "timestamp": "2026-12-10T15:14:47+00:00",
+      "last_traded_at": "2026-12-10T15:14:47+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.bitstamp.net/markets/sol/usd/",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "EUR",
+      "market": {
+        "name": "Bitvavo",
+        "identifier": "bitvavo",
+        "has_trading_incentive": false
+      },
+      "last": 55.269,
+      "volume": 623088.04139403,
+      "converted_last": {
+        "btc": 0.0012482,
+        "eth": 0.04040687,
+        "usd": 59.71
+      },
+      "converted_volume": {
+        "btc": 777.737,
+        "eth": 25177,
+        "usd": 37203873
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.021775,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://account.bitvavo.com/markets/SOL-EUR",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USD",
+      "market": {
+        "name": "Kraken",
+        "identifier": "kraken",
+        "has_trading_incentive": false
+      },
+      "last": 59.68,
+      "volume": 611324.92794744,
+      "converted_last": {
+        "btc": 0.00124819,
+        "eth": 0.04040664,
+        "usd": 59.71
+      },
+      "converted_volume": {
+        "btc": 763.051,
+        "eth": 24702,
+        "usd": 36501309
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016798,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://pro.kraken.com/app/trade/SOL-USD",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "WhiteBIT",
+        "identifier": "whitebit",
+        "has_trading_incentive": false
+      },
+      "last": 59.7543,
+      "volume": 585404.3908,
+      "converted_last": {
+        "btc": 0.00126128,
+        "eth": 0.0404183,
+        "usd": 59.73
+      },
+      "converted_volume": {
+        "btc": 738.361,
+        "eth": 23661,
+        "usd": 34963719
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.012076,
+      "timestamp": "2026-12-10T15:14:47+00:00",
+      "last_traded_at": "2026-12-10T15:14:47+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://whitebit.com/trade/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Websea",
+        "identifier": "websea",
+        "has_trading_incentive": false
+      },
+      "last": 59.68,
+      "volume": 565904.84,
+      "converted_last": {
+        "btc": 0.00125972,
+        "eth": 0.04036805,
+        "usd": 59.65
+      },
+      "converted_volume": {
+        "btc": 712.879,
+        "eth": 22844,
+        "usd": 33757067
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.033608,
+      "timestamp": "2026-12-10T15:14:52+00:00",
+      "last_traded_at": "2026-12-10T15:14:52+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.websea.com/en/trade/SOL-USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Bitbaby",
+        "identifier": "bitbaby-exchange",
+        "has_trading_incentive": false
+      },
+      "last": 59.74,
+      "volume": 518616.873,
+      "converted_last": {
+        "btc": 0.00126098,
+        "eth": 0.04040863,
+        "usd": 59.71
+      },
+      "converted_volume": {
+        "btc": 653.967,
+        "eth": 20957,
+        "usd": 30967372
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.050403,
+      "timestamp": "2026-12-10T15:14:47+00:00",
+      "last_traded_at": "2026-12-10T15:14:47+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.bitbaby.com/en-us/spot/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Hotcoin",
+        "identifier": "hotcoin_global",
+        "has_trading_incentive": false
+      },
+      "last": 59.7,
+      "volume": 508768.198,
+      "converted_last": {
+        "btc": 0.00126014,
+        "eth": 0.04038157,
+        "usd": 59.67
+      },
+      "converted_volume": {
+        "btc": 641.118,
+        "eth": 20545,
+        "usd": 30358952
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.050412,
+      "timestamp": "2026-12-10T15:14:47+00:00",
+      "last_traded_at": "2026-12-10T15:14:47+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.hotcoin.com/en_US/trade/exchange/?tradeCode=sol_usdt",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "CoinW",
+        "identifier": "coinw",
+        "has_trading_incentive": false
+      },
+      "last": 59.74906,
+      "volume": 437658.015,
+      "converted_last": {
+        "btc": 0.00126117,
+        "eth": 0.04041476,
+        "usd": 59.72
+      },
+      "converted_volume": {
+        "btc": 551.963,
+        "eth": 17688,
+        "usd": 26137163
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.039999,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.coinw.com/spot/solusdt",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "SOFID",
+      "market": {
+        "name": "Bullish",
+        "identifier": "bullish_com",
+        "has_trading_incentive": false
+      },
+      "last": 59.7725,
+      "volume": 413440.6335563,
+      "converted_last": {
+        "btc": 0.00124079,
+        "eth": 0.04044112,
+        "usd": 59.76
+      },
+      "converted_volume": {
+        "btc": 512.992,
+        "eth": 16720,
+        "usd": 24706994
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.011681,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://bullish.com/trade/",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "sofiusd",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "KRW",
+      "market": {
+        "name": "Upbit",
+        "identifier": "upbit",
+        "has_trading_incentive": false
+      },
+      "last": 80800,
+      "volume": 394898.74223673,
+      "converted_last": {
+        "btc": 0.00127415,
+        "eth": 0.04124706,
+        "usd": 60.95
+      },
+      "converted_volume": {
+        "btc": 503.161,
+        "eth": 16288,
+        "usd": 24069234
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.06215,
+      "timestamp": "2026-12-10T15:14:51+00:00",
+      "last_traded_at": "2026-12-10T15:14:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": true,
+      "is_stale": false,
+      "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-SOL",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "BTCC",
+        "identifier": "btcc",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 345087.4715,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 434.785,
+        "eth": 13933,
+        "usd": 20588431
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016841,
+      "timestamp": "2026-12-10T15:12:57+00:00",
+      "last_traded_at": "2026-12-10T15:12:57+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.btcc.com/en-US/spot/SOLUSDC",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Hibt",
+        "identifier": "hibt",
+        "has_trading_incentive": false
+      },
+      "last": 59.9,
+      "volume": 321941.3396999996,
+      "converted_last": {
+        "btc": 0.00126436,
+        "eth": 0.04051686,
+        "usd": 59.87
+      },
+      "converted_volume": {
+        "btc": 407.05,
+        "eth": 13044,
+        "usd": 19275074
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.033495,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://hibt.com/trade/SOL-USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USD",
+      "market": {
+        "name": "Niza.io",
+        "identifier": "niza-global",
+        "has_trading_incentive": false
+      },
+      "last": 59.68,
+      "volume": 305660.68470854,
+      "converted_last": {
+        "btc": 0.00124819,
+        "eth": 0.04040664,
+        "usd": 59.71
+      },
+      "converted_volume": {
+        "btc": 381.523,
+        "eth": 12351,
+        "usd": 18250548
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016821,
+      "timestamp": "2026-12-10T15:14:52+00:00",
+      "last_traded_at": "2026-12-10T15:14:52+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://niza.io/en/trade/sol-usd",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Aivora Exchange",
+        "identifier": "aivora-exchange",
+        "has_trading_incentive": false
+      },
+      "last": 59.7,
+      "volume": 296645.495,
+      "converted_last": {
+        "btc": 0.00126014,
+        "eth": 0.04038157,
+        "usd": 59.67
+      },
+      "converted_volume": {
+        "btc": 373.814,
+        "eth": 11979,
+        "usd": 17701276
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016807,
+      "timestamp": "2026-12-10T15:14:51+00:00",
+      "last_traded_at": "2026-12-10T15:14:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.aivora.com/en-us/spot/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "LBank",
+        "identifier": "lbank",
+        "has_trading_incentive": false
+      },
+      "last": 59.67,
+      "volume": 285812.85,
+      "converted_last": {
+        "btc": 0.0012595,
+        "eth": 0.04036128,
+        "usd": 59.64
+      },
+      "converted_volume": {
+        "btc": 359.983,
+        "eth": 11536,
+        "usd": 17046306
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016804,
+      "timestamp": "2026-12-10T15:14:47+00:00",
+      "last_traded_at": "2026-12-10T15:14:47+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.lbank.com/trade/sol_usdc",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USD",
+      "market": {
+        "name": "Crypto.com Exchange",
+        "identifier": "crypto_com",
+        "has_trading_incentive": false
+      },
+      "last": 59.73,
+      "volume": 273992.119,
+      "converted_last": {
+        "btc": 0.00124924,
+        "eth": 0.04044049,
+        "usd": 59.76
+      },
+      "converted_volume": {
+        "btc": 342.281,
+        "eth": 11080,
+        "usd": 16373371
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.033602,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://crypto.com/exchange/trade/spot/SOL_USD",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "Toobit",
+        "identifier": "toobit",
+        "has_trading_incentive": false
+      },
+      "last": 59.67,
+      "volume": 265953.213,
+      "converted_last": {
+        "btc": 0.0012595,
+        "eth": 0.04036128,
+        "usd": 59.64
+      },
+      "converted_volume": {
+        "btc": 334.969,
+        "eth": 10734,
+        "usd": 15861847
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016807,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.toobit.com/en-US/spot/SOL_USDC",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "KCEX",
+        "identifier": "kcex",
+        "has_trading_incentive": false
+      },
+      "last": 59.77,
+      "volume": 251573.168,
+      "converted_last": {
+        "btc": 0.00126162,
+        "eth": 0.04042892,
+        "usd": 59.74
+      },
+      "converted_volume": {
+        "btc": 317.389,
+        "eth": 10171,
+        "usd": 15029345
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016795,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.kcex.com/exchange/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "HitBTC",
+        "identifier": "hitbtc",
+        "has_trading_incentive": false
+      },
+      "last": 59.5469,
+      "volume": 242393.882,
+      "converted_last": {
+        "btc": 0.00125691,
+        "eth": 0.04027802,
+        "usd": 59.52
+      },
+      "converted_volume": {
+        "btc": 304.666,
+        "eth": 9763,
+        "usd": 14426909
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.270287,
+      "timestamp": "2026-12-10T15:14:11+00:00",
+      "last_traded_at": "2026-12-10T15:14:11+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://hitbtc.com/SOL-to-USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "FMFW.io",
+        "identifier": "bitcoin_com",
+        "has_trading_incentive": false
+      },
+      "last": 59.5469,
+      "volume": 242393.882,
+      "converted_last": {
+        "btc": 0.00125691,
+        "eth": 0.04027802,
+        "usd": 59.52
+      },
+      "converted_volume": {
+        "btc": 304.666,
+        "eth": 9763,
+        "usd": 14426909
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.188623,
+      "timestamp": "2026-12-10T15:14:10+00:00",
+      "last_traded_at": "2026-12-10T15:14:10+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://fmfw.io/SOL-to-USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Changelly PRO",
+        "identifier": "changelly",
+        "has_trading_incentive": false
+      },
+      "last": 59.5469,
+      "volume": 242393.882,
+      "converted_last": {
+        "btc": 0.00125691,
+        "eth": 0.04027802,
+        "usd": 59.52
+      },
+      "converted_volume": {
+        "btc": 304.666,
+        "eth": 9763,
+        "usd": 14426909
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.214734,
+      "timestamp": "2026-12-10T15:14:15+00:00",
+      "last_traded_at": "2026-12-10T15:14:15+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://pro.changelly.com",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "bitcastle",
+        "identifier": "bitcastle",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 229836.54,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 289.577,
+        "eth": 9280,
+        "usd": 13712389
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016804,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://bitcastle.io/en/exchange/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "KRW",
+      "market": {
+        "name": "Bithumb",
+        "identifier": "bithumb",
+        "has_trading_incentive": false
+      },
+      "last": 80800,
+      "volume": 217259.710661433,
+      "converted_last": {
+        "btc": 0.00127415,
+        "eth": 0.04124706,
+        "usd": 60.95
+      },
+      "converted_volume": {
+        "btc": 276.822,
+        "eth": 8961,
+        "usd": 13242065
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.124069,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": true,
+      "is_stale": false,
+      "trade_url": "https://www.bithumb.com/trade/order/SOL_KRW",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Tothemoon",
+        "identifier": "cryptology",
+        "has_trading_incentive": false
+      },
+      "last": 59.8550015,
+      "volume": 215038.96574056,
+      "converted_last": {
+        "btc": 0.00126341,
+        "eth": 0.04048642,
+        "usd": 59.83
+      },
+      "converted_volume": {
+        "btc": 271.682,
+        "eth": 8706,
+        "usd": 12865009
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.169734,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://tothemoon.com/trading/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Zoomex",
+        "identifier": "zoomex",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 215566.4364,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 271.598,
+        "eth": 8703,
+        "usd": 12861014
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.01681,
+      "timestamp": "2026-12-10T15:14:51+00:00",
+      "last_traded_at": "2026-12-10T15:14:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.zoomex.com/trade/spot/SOL/USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "Biconomy.com",
+        "identifier": "biconomy",
+        "has_trading_incentive": false
+      },
+      "last": 59.675,
+      "volume": 211526.6978,
+      "converted_last": {
+        "btc": 0.00125961,
+        "eth": 0.04036466,
+        "usd": 59.65
+      },
+      "converted_volume": {
+        "btc": 266.441,
+        "eth": 8538,
+        "usd": 12616826
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.033602,
+      "timestamp": "2026-12-10T15:14:51+00:00",
+      "last_traded_at": "2026-12-10T15:14:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.biconomy.com/exchange/SOL_USDC",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "IMBX",
+        "identifier": "imbx",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 203632.1476,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 256.562,
+        "eth": 8222,
+        "usd": 12148996
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016807,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.imbx.io/spot/?coin=SOL-USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "HTX",
+        "identifier": "huobi",
+        "has_trading_incentive": false
+      },
+      "last": 59.6995,
+      "volume": 202238.2166898464,
+      "converted_last": {
+        "btc": 0.00126013,
+        "eth": 0.04038124,
+        "usd": 59.67
+      },
+      "converted_volume": {
+        "btc": 254.846,
+        "eth": 8167,
+        "usd": 12067753
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.020998,
+      "timestamp": "2026-12-10T15:14:51+00:00",
+      "last_traded_at": "2026-12-10T15:14:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.huobi.com/en-us/exchange/sol_usdt",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "EUR",
+      "market": {
+        "name": "Kraken",
+        "identifier": "kraken",
+        "has_trading_incentive": false
+      },
+      "last": 55.34,
+      "volume": 191208.7328853,
+      "converted_last": {
+        "btc": 0.0012498,
+        "eth": 0.04045877,
+        "usd": 59.79
+      },
+      "converted_volume": {
+        "btc": 238.973,
+        "eth": 7736,
+        "usd": 11431521
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.018132,
+      "timestamp": "2026-12-10T15:14:09+00:00",
+      "last_traded_at": "2026-12-10T15:14:09+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://pro.kraken.com/app/trade/SOL-EUR",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "EUR",
+      "market": {
+        "name": "Bit2Me",
+        "identifier": "bit2me",
+        "has_trading_incentive": false
+      },
+      "last": 55.34,
+      "volume": 187384.558227594,
+      "converted_last": {
+        "btc": 0.0012498,
+        "eth": 0.04045877,
+        "usd": 59.79
+      },
+      "converted_volume": {
+        "btc": 234.194,
+        "eth": 7581,
+        "usd": 11202890
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.018155,
+      "timestamp": "2026-12-10T15:14:10+00:00",
+      "last_traded_at": "2026-12-10T15:14:10+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://pro.bit2me.com/exchange/SOL-EUR",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "DigiFinex",
+        "identifier": "digifinex",
+        "has_trading_incentive": false
+      },
+      "last": 59.6999,
+      "volume": 187661.88,
+      "converted_last": {
+        "btc": 0.00126014,
+        "eth": 0.04038151,
+        "usd": 59.67
+      },
+      "converted_volume": {
+        "btc": 236.479,
+        "eth": 7578,
+        "usd": 11198044
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.01681,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.digifinex.com/en-ww/trade/usdt/sol",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "BitDelta",
+        "identifier": "bitdelta",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 181848.904,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 229.116,
+        "eth": 7342,
+        "usd": 10849376
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": -20.504202,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://bitdelta.com/en/trade/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Crypto.com Exchange",
+        "identifier": "crypto_com",
+        "has_trading_incentive": false
+      },
+      "last": 59.76,
+      "volume": 172798.508,
+      "converted_last": {
+        "btc": 0.0012614,
+        "eth": 0.04042216,
+        "usd": 59.73
+      },
+      "converted_volume": {
+        "btc": 217.969,
+        "eth": 6985,
+        "usd": 10321506
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.033585,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://crypto.com/exchange/trade/spot/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "WBT",
+      "market": {
+        "name": "WhiteBIT",
+        "identifier": "whitebit",
+        "has_trading_incentive": false
+      },
+      "last": 1.2109,
+      "volume": 142085.81,
+      "converted_last": {
+        "btc": 0.00123955,
+        "eth": 0.04039945,
+        "usd": 59.7
+      },
+      "converted_volume": {
+        "btc": 176.122,
+        "eth": 5740,
+        "usd": 8482224
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.156701,
+      "timestamp": "2026-12-10T15:14:47+00:00",
+      "last_traded_at": "2026-12-10T15:14:47+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://whitebit.com/trade/SOL_WBT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "whitebit",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Bitunix",
+        "identifier": "bitunix",
+        "has_trading_incentive": false
+      },
+      "last": 59.74,
+      "volume": 139744.322,
+      "converted_last": {
+        "btc": 0.00126098,
+        "eth": 0.04040863,
+        "usd": 59.71
+      },
+      "converted_volume": {
+        "btc": 176.215,
+        "eth": 5647,
+        "usd": 8344338
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016807,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.bitunix.com/spot-trade/SOLUSDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "Kraken",
+        "identifier": "kraken",
+        "has_trading_incentive": false
+      },
+      "last": 59.67,
+      "volume": 138760.9922811,
+      "converted_last": {
+        "btc": 0.0012595,
+        "eth": 0.04036128,
+        "usd": 59.64
+      },
+      "converted_volume": {
+        "btc": 174.77,
+        "eth": 5601,
+        "usd": 8275913
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.067148,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://pro.kraken.com/app/trade/SOL-USDC",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Byte Exchange",
+        "identifier": "byte-exchange",
+        "has_trading_incentive": false
+      },
+      "last": 59.755,
+      "volume": 138235.125,
+      "converted_last": {
+        "btc": 0.0012613,
+        "eth": 0.04041878,
+        "usd": 59.73
+      },
+      "converted_volume": {
+        "btc": 174.356,
+        "eth": 5587,
+        "usd": 8256294
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.09995,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://bexc.io/exchange/SOL-USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "XT.COM",
+        "identifier": "xt",
+        "has_trading_incentive": false
+      },
+      "last": 59.67,
+      "volume": 137799.378,
+      "converted_last": {
+        "btc": 0.0012595,
+        "eth": 0.04036128,
+        "usd": 59.64
+      },
+      "converted_volume": {
+        "btc": 173.559,
+        "eth": 5562,
+        "usd": 8218561
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016858,
+      "timestamp": "2026-12-10T15:14:51+00:00",
+      "last_traded_at": "2026-12-10T15:14:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.xt.com/en/trade/sol_usdc",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "Bit2Me",
+        "identifier": "bit2me",
+        "has_trading_incentive": false
+      },
+      "last": 59.67,
+      "volume": 135985.77243547802,
+      "converted_last": {
+        "btc": 0.0012595,
+        "eth": 0.04036128,
+        "usd": 59.64
+      },
+      "converted_volume": {
+        "btc": 171.275,
+        "eth": 5489,
+        "usd": 8110395
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.050429,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://pro.bit2me.com/exchange/SOL-USDC",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Phemex",
+        "identifier": "phemex",
+        "has_trading_incentive": false
+      },
+      "last": 59.71,
+      "volume": 127735.365,
+      "converted_last": {
+        "btc": 0.00126035,
+        "eth": 0.04038834,
+        "usd": 59.68
+      },
+      "converted_volume": {
+        "btc": 160.991,
+        "eth": 5159,
+        "usd": 7623435
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.067204,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://phemex.com/trade/SOL-USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "Azbit",
+        "identifier": "azbit",
+        "has_trading_incentive": false
+      },
+      "last": 59.65,
+      "volume": 125675.321,
+      "converted_last": {
+        "btc": 0.00125908,
+        "eth": 0.04034775,
+        "usd": 59.62
+      },
+      "converted_volume": {
+        "btc": 158.236,
+        "eth": 5071,
+        "usd": 7492952
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016829,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://azbit.com/exchange/SOL_USDC?referralCode=OH5QDS1",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "BTC",
+      "market": {
+        "name": "WhiteBIT",
+        "identifier": "whitebit",
+        "has_trading_incentive": false
+      },
+      "last": 0.00124388,
+      "volume": 115215.42,
+      "converted_last": {
+        "btc": 0.00123132,
+        "eth": 0.03986058,
+        "usd": 58.9
+      },
+      "converted_volume": {
+        "btc": 141.867,
+        "eth": 4593,
+        "usd": 6786374
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.270404,
+      "timestamp": "2026-12-10T15:14:47+00:00",
+      "last_traded_at": "2026-12-10T15:14:47+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": true,
+      "is_stale": false,
+      "trade_url": "https://whitebit.com/trade/SOL_BTC",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "bitcoin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "XRP",
+      "market": {
+        "name": "Bitrue",
+        "identifier": "bitrue",
+        "has_trading_incentive": false
+      },
+      "last": 74.559,
+      "volume": 105449.32965,
+      "converted_last": {
+        "btc": 0.00124007,
+        "eth": 0.04041647,
+        "usd": 59.72
+      },
+      "converted_volume": {
+        "btc": 130.764,
+        "eth": 4262,
+        "usd": 6297754
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.282289,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.bitrue.com/trade/sol_xrp",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "ripple",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "CoinW",
+        "identifier": "coinw",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 103979.818,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 131.007,
+        "eth": 4198,
+        "usd": 6203590
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.117667,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.coinw.com/spot/solusdc",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "Bitget",
+        "identifier": "bitget",
+        "has_trading_incentive": false
+      },
+      "last": 59.72,
+      "volume": 100139.64,
+      "converted_last": {
+        "btc": 0.00126056,
+        "eth": 0.0403951,
+        "usd": 59.69
+      },
+      "converted_volume": {
+        "btc": 126.232,
+        "eth": 4045,
+        "usd": 5977482
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.050395,
+      "timestamp": "2026-12-10T15:14:51+00:00",
+      "last_traded_at": "2026-12-10T15:14:51+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.bitget.com/spot/SOLUSDC",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "BTSE",
+        "identifier": "btse",
+        "has_trading_incentive": false
+      },
+      "last": 59.67,
+      "volume": 97185.662,
+      "converted_last": {
+        "btc": 0.0012595,
+        "eth": 0.04036128,
+        "usd": 59.64
+      },
+      "converted_volume": {
+        "btc": 122.406,
+        "eth": 3923,
+        "usd": 5796298
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.08296,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.btse.com/en/trading/SOL-USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "EUR",
+      "market": {
+        "name": "Niza.io",
+        "identifier": "niza-global",
+        "has_trading_incentive": false
+      },
+      "last": 55.34,
+      "volume": 95590.61661143,
+      "converted_last": {
+        "btc": 0.0012498,
+        "eth": 0.04045877,
+        "usd": 59.79
+      },
+      "converted_volume": {
+        "btc": 119.469,
+        "eth": 3867,
+        "usd": 5714938
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.018155,
+      "timestamp": "2026-12-10T15:14:52+00:00",
+      "last_traded_at": "2026-12-10T15:14:52+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://niza.io/en/trade/sol-eur",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Coinbase Exchange",
+        "identifier": "gdax",
+        "has_trading_incentive": false
+      },
+      "last": 59.75,
+      "volume": 95024.327,
+      "converted_last": {
+        "btc": 0.00126119,
+        "eth": 0.04041539,
+        "usd": 59.72
+      },
+      "converted_volume": {
+        "btc": 119.844,
+        "eth": 3840,
+        "usd": 5674991
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016793,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.coinbase.com/advanced-trade/spot/SOL-USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "OKX",
+        "identifier": "okex",
+        "has_trading_incentive": false
+      },
+      "last": 59.66,
+      "volume": 94215.40157,
+      "converted_last": {
+        "btc": 0.00125929,
+        "eth": 0.04035452,
+        "usd": 59.63
+      },
+      "converted_volume": {
+        "btc": 118.645,
+        "eth": 3802,
+        "usd": 5618206
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.033272,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.okx.com/trade-spot/sol-usdc",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "AlphaX",
+        "identifier": "alphax-spot",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 89499.343,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 112.763,
+        "eth": 3614,
+        "usd": 5339664
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.050403,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.alphax.com/en-US/spot/SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Bitrue",
+        "identifier": "bitrue",
+        "has_trading_incentive": false
+      },
+      "last": 59.7,
+      "volume": 88499.48025,
+      "converted_last": {
+        "btc": 0.00126014,
+        "eth": 0.04038157,
+        "usd": 59.67
+      },
+      "converted_volume": {
+        "btc": 111.522,
+        "eth": 3574,
+        "usd": 5280895
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.100705,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.bitrue.com/trade/sol_usdt",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Bullish",
+        "identifier": "bullish_com",
+        "has_trading_incentive": false
+      },
+      "last": 59.7570269,
+      "volume": 84054.270533,
+      "converted_last": {
+        "btc": 0.00126134,
+        "eth": 0.04042015,
+        "usd": 59.73
+      },
+      "converted_volume": {
+        "btc": 106.021,
+        "eth": 3397,
+        "usd": 5020434
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.011681,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://bullish.com/trade/",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "P2B",
+        "identifier": "p2pb2b",
+        "has_trading_incentive": false
+      },
+      "last": 59.69,
+      "volume": 83321.95,
+      "converted_last": {
+        "btc": 0.00125993,
+        "eth": 0.04037481,
+        "usd": 59.66
+      },
+      "converted_volume": {
+        "btc": 104.98,
+        "eth": 3364,
+        "usd": 4971111
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016807,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": null,
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "TRY",
+      "market": {
+        "name": "Binance",
+        "identifier": "binance",
+        "has_trading_incentive": false
+      },
+      "last": 3050,
+      "volume": 83121.22,
+      "converted_last": {
+        "btc": 0.00124849,
+        "eth": 0.04041643,
+        "usd": 59.72
+      },
+      "converted_volume": {
+        "btc": 103.776,
+        "eth": 3359,
+        "usd": 4964248
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.023008,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.binance.com/en/trade/SOL_TRY",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Coinstore",
+        "identifier": "coinstore",
+        "has_trading_incentive": false
+      },
+      "last": 59.666,
+      "volume": 81044.625,
+      "converted_last": {
+        "btc": 0.00125942,
+        "eth": 0.04035858,
+        "usd": 59.64
+      },
+      "converted_volume": {
+        "btc": 102.069,
+        "eth": 3271,
+        "usd": 4833299
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.033623,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.coinstore.com/#/spot/SOLUSDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "BingX",
+        "identifier": "bingx",
+        "has_trading_incentive": false
+      },
+      "last": 59.71,
+      "volume": 79139.1333860215,
+      "converted_last": {
+        "btc": 0.00126035,
+        "eth": 0.04038834,
+        "usd": 59.68
+      },
+      "converted_volume": {
+        "btc": 99.743,
+        "eth": 3196,
+        "usd": 4723140
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.134251,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://bingx.com/en/spot/SOLUSDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "FDUSD",
+      "market": {
+        "name": "Binance",
+        "identifier": "binance",
+        "has_trading_incentive": false
+      },
+      "last": 59.91,
+      "volume": 73239.045,
+      "converted_last": {
+        "btc": 0.00123888,
+        "eth": 0.04037773,
+        "usd": 59.67
+      },
+      "converted_volume": {
+        "btc": 90.734,
+        "eth": 2957,
+        "usd": 4369867
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.03345,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.binance.com/en/trade/SOL_FDUSD",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "first-digital-usd",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Bitfinex",
+        "identifier": "bitfinex",
+        "has_trading_incentive": false
+      },
+      "last": 59.759,
+      "volume": 71418.27916002,
+      "converted_last": {
+        "btc": 0.00126138,
+        "eth": 0.04042148,
+        "usd": 59.73
+      },
+      "converted_volume": {
+        "btc": 90.086,
+        "eth": 2887,
+        "usd": 4265846
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.067204,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://trading.bitfinex.com/t/SOL:UST?type=exchange",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USD",
+      "market": {
+        "name": "Bitfinex",
+        "identifier": "bitfinex",
+        "has_trading_incentive": false
+      },
+      "last": 59.839,
+      "volume": 69742.63106759,
+      "converted_last": {
+        "btc": 0.00125152,
+        "eth": 0.04051429,
+        "usd": 59.87
+      },
+      "converted_volume": {
+        "btc": 87.284,
+        "eth": 2826,
+        "usd": 4175324
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.067114,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://trading.bitfinex.com/t/SOL:USD?type=exchange",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Kraken",
+        "identifier": "kraken",
+        "has_trading_incentive": false
+      },
+      "last": 59.7,
+      "volume": 69949.99876533,
+      "converted_last": {
+        "btc": 0.00126014,
+        "eth": 0.04038157,
+        "usd": 59.67
+      },
+      "converted_volume": {
+        "btc": 88.147,
+        "eth": 2825,
+        "usd": 4174020
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.016787,
+      "timestamp": "2026-12-10T15:12:26+00:00",
+      "last_traded_at": "2026-12-10T15:12:26+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://pro.kraken.com/app/trade/SOL-USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USD",
+      "market": {
+        "name": "Bullish",
+        "identifier": "bullish_com",
+        "has_trading_incentive": false
+      },
+      "last": 59.7293,
+      "volume": 67595.2384021,
+      "converted_last": {
+        "btc": 0.00124922,
+        "eth": 0.04044002,
+        "usd": 59.76
+      },
+      "converted_volume": {
+        "btc": 84.441,
+        "eth": 2734,
+        "usd": 4039346
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.011682,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://bullish.com/trade/",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USD1",
+      "market": {
+        "name": "Binance",
+        "identifier": "binance",
+        "has_trading_incentive": false
+      },
+      "last": 59.76,
+      "volume": 64158.961,
+      "converted_last": {
+        "btc": 0.00123955,
+        "eth": 0.04039952,
+        "usd": 59.7
+      },
+      "converted_volume": {
+        "btc": 79.528,
+        "eth": 2592,
+        "usd": 3830162
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.033551,
+      "timestamp": "2026-12-10T15:14:49+00:00",
+      "last_traded_at": "2026-12-10T15:14:49+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.binance.com/en/trade/SOL_USD1",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd1-wlfi",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "P2B",
+        "identifier": "p2pb2b",
+        "has_trading_incentive": false
+      },
+      "last": 59.66,
+      "volume": 63411.543,
+      "converted_last": {
+        "btc": 0.00125929,
+        "eth": 0.04035452,
+        "usd": 59.63
+      },
+      "converted_volume": {
+        "btc": 79.854,
+        "eth": 2559,
+        "usd": 3781325
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.033636,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": null,
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDC",
+      "market": {
+        "name": "KuCoin",
+        "identifier": "kucoin",
+        "has_trading_incentive": false
+      },
+      "last": 59.66,
+      "volume": 63210.464,
+      "converted_last": {
+        "btc": 0.00125929,
+        "eth": 0.04035452,
+        "usd": 59.63
+      },
+      "converted_volume": {
+        "btc": 79.601,
+        "eth": 2551,
+        "usd": 3769335
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.050403,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.kucoin.com/trade/SOL-USDC",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd-coin",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "EUR",
+      "market": {
+        "name": "WhiteBIT",
+        "identifier": "whitebit",
+        "has_trading_incentive": false
+      },
+      "last": 55.27,
+      "volume": 58185.8,
+      "converted_last": {
+        "btc": 0.00124822,
+        "eth": 0.0404076,
+        "usd": 59.71
+      },
+      "converted_volume": {
+        "btc": 72.629,
+        "eth": 2351,
+        "usd": 3474270
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.416139,
+      "timestamp": "2026-12-10T15:14:47+00:00",
+      "last_traded_at": "2026-12-10T15:14:47+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://whitebit.com/trade/SOL_EUR",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "EUR",
+      "market": {
+        "name": "Coinbase Exchange",
+        "identifier": "gdax",
+        "has_trading_incentive": false
+      },
+      "last": 55.25,
+      "volume": 58017.322,
+      "converted_last": {
+        "btc": 0.00124777,
+        "eth": 0.04039298,
+        "usd": 59.69
+      },
+      "converted_volume": {
+        "btc": 72.392,
+        "eth": 2343,
+        "usd": 3462957
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.036278,
+      "timestamp": "2026-12-10T15:14:48+00:00",
+      "last_traded_at": "2026-12-10T15:14:48+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.coinbase.com/advanced-trade/spot/SOL-EUR",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "EUR",
+      "market": {
+        "name": "Bitstamp by Robinhood",
+        "identifier": "bitstamp",
+        "has_trading_incentive": false
+      },
+      "last": 55.325,
+      "volume": 53684.26013,
+      "converted_last": {
+        "btc": 0.00124946,
+        "eth": 0.04044781,
+        "usd": 59.77
+      },
+      "converted_volume": {
+        "btc": 67.076,
+        "eth": 2171,
+        "usd": 3208674
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.043576,
+      "timestamp": "2026-12-10T15:14:11+00:00",
+      "last_traded_at": "2026-12-10T15:14:11+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.bitstamp.net/markets/sol/eur/",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USD1",
+      "market": {
+        "name": "Bitrue",
+        "identifier": "bitrue",
+        "has_trading_incentive": false
+      },
+      "last": 59.83,
+      "volume": 52915.87275,
+      "converted_last": {
+        "btc": 0.001241,
+        "eth": 0.04044684,
+        "usd": 59.77
+      },
+      "converted_volume": {
+        "btc": 65.669,
+        "eth": 2140,
+        "usd": 3162672
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.368016,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://www.bitrue.com/trade/sol_usd1",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "usd1-wlfi",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USD",
+      "market": {
+        "name": "WhiteBIT",
+        "identifier": "whitebit",
+        "has_trading_incentive": false
+      },
+      "last": 59.84,
+      "volume": 52529.72,
+      "converted_last": {
+        "btc": 0.00125154,
+        "eth": 0.04051497,
+        "usd": 59.87
+      },
+      "converted_volume": {
+        "btc": 65.743,
+        "eth": 2128,
+        "usd": 3144881
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.285187,
+      "timestamp": "2026-12-10T15:14:08+00:00",
+      "last_traded_at": "2026-12-10T15:14:08+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://whitebit.com/trade/SOL_USD",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "USDT",
+      "market": {
+        "name": "Vindax",
+        "identifier": "vindax",
+        "has_trading_incentive": false
+      },
+      "last": 59.72,
+      "volume": 49032.625,
+      "converted_last": {
+        "btc": 0.00126056,
+        "eth": 0.0403951,
+        "usd": 59.69
+      },
+      "converted_volume": {
+        "btc": 61.809,
+        "eth": 1981,
+        "usd": 2926830
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.01,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": false,
+      "is_stale": false,
+      "trade_url": "https://vindax.com/exchange-base.html?symbol=SOL_USDT",
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "tether",
+      "coin_mcap_usd": 35439699671.378456
+    },
+    {
+      "base": "SOL",
+      "target": "BTC",
+      "market": {
+        "name": "P2B",
+        "identifier": "p2pb2b",
+        "has_trading_incentive": false
+      },
+      "last": 0.0012457,
+      "volume": 44739.13,
+      "converted_last": {
+        "btc": 0.00123312,
+        "eth": 0.0399189,
+        "usd": 58.99
+      },
+      "converted_volume": {
+        "btc": 55.169,
+        "eth": 1786,
+        "usd": 2639063
+      },
+      "trust_score": null,
+      "bid_ask_spread_percentage": 0.018013,
+      "timestamp": "2026-12-10T15:14:50+00:00",
+      "last_traded_at": "2026-12-10T15:14:50+00:00",
+      "last_fetch_at": "2026-12-10T15:14:40+00:00",
+      "is_anomaly": true,
+      "is_stale": false,
+      "trade_url": null,
+      "token_info_url": null,
+      "coin_id": "solana",
+      "target_coin_id": "bitcoin",
+      "coin_mcap_usd": 35439699671.378456
+    }
+  ]
+}
