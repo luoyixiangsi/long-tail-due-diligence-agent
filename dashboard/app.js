@@ -49,13 +49,15 @@ function drawChart(prices) {
   ctx.stroke();
   ctx.fillStyle = '#333';
   ctx.font = '12px sans-serif';
-  ctx.fillText(`$${max.toFixed(2)}`, 6, 18);
-  ctx.fillText(`$${min.toFixed(2)}`, 6, canvas.height - 8);
+  ctx.fillText(fmtPrice(max), 6, 18);
+  ctx.fillText(fmtPrice(min), 6, canvas.height - 8);
 }
 
 function render(report, memoText) {
   $('report').hidden = false;
   document.querySelectorAll('#report .card').forEach((el) => { el.hidden = false; });
+  // A single-token report has no board rows; do not show an empty board card.
+  if (!document.querySelector('#boardTable tbody tr')) $('boardCard').hidden = true;
   const t = report.token;
   const m = report.market;
   $('score').textContent = report.score === null ? '—' : `${report.score}`;
